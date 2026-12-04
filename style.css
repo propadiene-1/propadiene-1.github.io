@@ -6,8 +6,9 @@
   --bg: #fcfbfc;
   --text: #3a3236; /* all text: one soft near-black */
   --accent: #d84190; /* links + labels */
-  --font: "Nunito", sans-serif;
-  /* --font: "JetBrains Mono", monospace; */
+  /*--font: "Nunito", sans-serif;
+  --font: "JetBrains Mono", monospace;*/
+  --font: "JetBrains Mono NF", monospace;
 }
 
 /* dark mode? paste these into :root instead
@@ -24,7 +25,7 @@ body {
   padding: 5rem 1.5rem;
   background: var(--bg);
   color: var(--text);
-  font: 15px/1.5 var(--font);
+  font: 14px/1.7 var(--font);
 }
 
 a {
@@ -63,7 +64,7 @@ main > :first-child {
 
 h1 {
   color: var(--accent);
-  margin-bottom: 0.25rem;
+  margin-bottom: 0.5rem;
   font-size: 2rem;
   font-weight: 500;
 }
@@ -73,7 +74,7 @@ h2 {
   display: flex;
   align-items: center;
   gap: 0.75rem;
-  margin: 2rem 0 0.75rem;
+  margin: 2.5rem 0 1rem;
   color: var(--accent);
   font-size: inherit;
   font-weight: 400;
@@ -92,7 +93,7 @@ ul {
 }
 
 li {
-  margin-bottom: 0.6rem;
+  margin-bottom: 0.9rem;
 }
 
 small {
@@ -102,13 +103,13 @@ small {
 
 /* contact rows: label ····· link */
 .contact {
-  margin-top: 2rem;
+  margin-top: 2.5rem;
 }
 
 .contact li {
   display: flex;
   gap: 0.75rem;
-  margin-bottom: 0.1rem;
+  margin-bottom: 0.2rem;
 }
 
 .contact span {
