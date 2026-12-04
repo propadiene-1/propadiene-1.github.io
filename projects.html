@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>projects · Aileen Liang</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <a href="index.html">home</a>
+    <a href="projects.html" class="active">projects</a>
+    <a href="notes.html">notes</a>
+    <a href="art.html">art</a>
+  </nav>
+
+  <main>
+    <!-- thumbnail inside a link: point href at a site, repo, or pdf.
+         drop the <a> to make the image enlarge on click instead -->
+    <h2>projects</h2>
+    <p>I like to build software. Below are some of my projects, and you can also view them on <a href="https://github.com/propadiene-1">GitHub</a>.</p>
+    <div class="grid">
+      <figure>
+        <a href="https://ok-socrates.vercel.app/"><img src="src/oksocrates.png" alt=""></a>
+        <figcaption>
+          Ok, Socrates
+          <small>Won the Education Track at HackMIT 2025</small>
+        </figcaption>
+      </figure>
+      <figure>
+        <a href="https://wellesleyhacks.org/"><img src="src/whack2026.jpg" alt=""></a>
+        <figcaption>
+          Wellesley Hacks '26 Website
+          <small>Most of the images are hand-drawn by our team lead Nina!</small>
+        </figcaption>
+      </figure>
+      <figure>
+        <a href="https://example.com"><img src="src/dfjk.png" alt=""></a>
+        <figcaption>
+          DFJK Leaderboard
+          <small>Global rankings for the best typing game</small>
+        </figcaption>
+      </figure>
+    </div>
+  </main>
+
+  <script src="lightbox.js"></script>
+  <script>
+    document.querySelectorAll('a[href^="http"], a[href$=".pdf"]').forEach(a => a.target = "_blank");
+  </script>
+</body>
+</html>

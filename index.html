@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aileen Liang</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<script>
+  document.querySelectorAll('a[href^="http"], a[href$=".pdf"]').forEach(a => a.target = "_blank");
+</script>
+<body>
+
+  <!-- same on every page; move class="active" to the current page -->
+  <nav>
+    <a href="index.html" class="active">home</a>
+    <a href="projects.html">projects</a>
+    <a href="notes.html">notes</a>
+    <a href="art.html">art</a>
+  </nav>
+
+  <main>
+    <h1>Aileen Liang</h1>
+    <p>Hi! I'm  Aileen, a junior at Wellesley College studying both Computer Science and Mathematics. I'm interested in software, ML,
+      computational social science, and AI safety.<br>
+      <br>
+      Currently, I'm analyzing political discourse on social media at the Wellesley CRED Lab,
+      and tracking real-time AI incidents with the <a href="https://airisk.mit.edu/">MIT AI Risk Initiative</a>.<br>
+      <br>
+      In Summer 2027, I'll be interning at <a href="https://about.google/">Google</a> to work on agentic debugging.
+    </p>
+
+    <h2>papers</h2>
+    <ul>
+      <li>
+        <a href="https://www.jmir.org/2024/1/e54506/">Influencers in Policy Fields on Social Media: Global Longitudinal Study of Dietary Sodium Reduction Posts, 2006-2022</a>
+        <small>JMIR 2024</small>
+      </li>
+    </ul>
+
+    <ul class="contact">
+      <li><span>email</span><a href="mailto:al151@wellesley.edu">al151@wellesley.edu</a></li>
+      <li><span>github</span><a href="https://github.com/propadiene-1">github.com/propadiene-1</a></li>
+      <li><span>linkedin</span><a href="https://www.linkedin.com/in/aileen-liang/">in/aileen-liang</a></li>
+    </ul>
+  </main>
+  <script>
+    document.querySelectorAll('a[href^="http"], a[href$=".pdf"]').forEach(a => a.target = "_blank");
+  </script>
+</body>
+</html>

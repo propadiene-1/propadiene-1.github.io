@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>art · Aileen Liang</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <a href="index.html">home</a>
+    <a href="projects.html">projects</a>
+    <a href="notes.html">notes</a>
+    <a href="art.html" class="active">art</a>
+  </nav>
+
+  <main>
+    <!-- plain image: enlarges on click.
+         image inside a link: opens the link instead (e.g. a pdf in files/) -->
+
+    <h2>art</h2>
+    <p>
+      I love to doodle, and create layouts for Wellesley's <a href="https://wcgenerasians.wordpress.com/">GenerAsians</a> magazine.
+    </p>
+    
+    <div class="grid">
+      <figure>
+        <img src="src/rykard.jpg" alt="">
+        <figcaption>
+          Rykard from Elden Ring (I still haven't played this game...)
+        </figcaption>
+      </figure>
+      <figure>
+        <a href="src/ga2026f.pdf" target="_blank"><iframe src="src/ga2026f.pdf#toolbar=0&navpanes=0&view=Fit&zoom=page-fit"></iframe></a>
+        <figcaption>
+          GenerAsians Layout, Fall 2026
+        </figcaption>
+      </figure>
+      <figure>
+        <a href="src/ga2026s.pdf" target="_blank"><iframe src="src/ga2026s.pdf#toolbar=0&navpanes=0&view=Fit&zoom=page-fit"></iframe></a>
+        <figcaption>
+          GenerAsians Layout, Spring 2026
+        </figcaption>
+      </figure>
+
+      <figure>
+        <img src="src/cube.jpg" alt="">
+        <figcaption>
+          8x8 Mastermorphinx (just don't ask about parity).
+        </figcaption>
+      </figure>
+            <figure>
+        <img src="src/eyes.jpg" alt="">
+        <figcaption>
+          Ink drawing from December 2025
+        </figcaption>
+      </figure>
+      <figure>
+        <a href="src/ga2025f.pdf" target="_blank"><iframe src="src/ga2025f.pdf#toolbar=0&navpanes=0&view=Fit&zoom=page-fit"></iframe></a>
+        <figcaption>
+          GenerAsians Layout, Fall 2025
+        </figcaption>
+      </figure>
+    </div>
+  </main>
+
+  <script src="lightbox.js"></script>
+  <script>
+    document.querySelectorAll('a[href^="http"], a[href$=".pdf"]').forEach(a => a.target = "_blank");
+  </script>
+</body>
+</html>

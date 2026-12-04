@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>notes · Aileen Liang</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <a href="index.html">home</a>
+    <a href="projects.html">projects</a>
+    <a href="notes.html" class="active">notes</a>
+    <a href="art.html">art</a>
+  </nav>
+
+  <main>
+    <!-- one line per course; put the pdfs in files/ -->
+    <h2>course notes</h2>
+    <p>Here are my course notes for some of my favorite classes. :)</p>
+    <ul>
+      <li>
+        <a href="files/course-notes.pdf">MATH 307 Topology · Fall 2026</a>
+      </li>
+    </ul>
+    </ul>
+        <ul>
+      <li>
+        <a href="files/course-notes.pdf">MATH 225 Combinatorics and Graph Theory · Fall 2026</a>
+      </li>
+    </ul>
+    <ul>
+      <li>
+        <a href="files/course-notes.pdf">MATH 302 Real Analysis · Spring 2026</a>
+      </li>
+    <ul>
+      <li>
+        <a href="files/course-notes.pdf">6.390 Machine Learning · Fall 2025</a>
+      </li>
+    </ul>
+    <ul>
+      <li>
+        <a href="files/course-notes.pdf">POL1 258 American Political Economy · Summer 2026</a>
+      </li>
+  </ul>
+   <ul>
+      <li>
+        <a href="files/course-notes.pdf">PHIL 213 Justice · Spring 2026</a>
+      </li>
+    </ul>
+    <ul>
+      <li>
+        <a href="files/course-notes.pdf">POL4 216 Canons of Political Thought · Fall 2025</a>
+      </li>
+    </ul>
+  </main>
+  <script>
+    document.querySelectorAll('a[href^="http"], a[href$=".pdf"]').forEach(a => a.target = "_blank");
+  </script>
+</body>
+</html>
