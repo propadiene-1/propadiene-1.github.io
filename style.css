@@ -18,11 +18,12 @@
   color-scheme: dark;
 }
 
+/* three columns: nav | text | empty mirror, so the text stays centered */
 body {
-  display: flex;
-  gap: 4rem;
-  max-width: 820px;
-  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr minmax(0, 640px) 1fr;
+  column-gap: 4rem;
+  margin: 0;
   padding: 5rem 1.5rem;
   background: var(--bg);
   color: var(--text);
@@ -35,9 +36,10 @@ a {
 
 /* sidebar */
 nav {
+  justify-self: end; /* sit right next to the text column */
   position: sticky;
   top: 5rem;
-  align-self: flex-start;
+  align-self: start;
   display: flex;
   flex-direction: column;
   min-width: 100px;
@@ -86,7 +88,7 @@ nav button::after {
 
 /* content */
 main {
-  flex: 1;
+  grid-column: 2;
   min-width: 0;
 }
 
@@ -211,6 +213,7 @@ dialog img {
 /* phones: sidebar goes on top */
 @media (max-width: 640px) {
   body {
+    display: flex;
     flex-direction: column;
     gap: 2rem;
     padding: 2rem 1.25rem;
