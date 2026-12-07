@@ -24,6 +24,7 @@
 }
 
 /* three columns: nav | text | empty mirror, so the text stays centered */
+/* three columns: nav | text | empty mirror, so the text stays centered */
 body {
   display: grid;
   grid-template-columns: 1fr minmax(0, 720px) 1fr;
